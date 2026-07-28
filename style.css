@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+}
+
+@font-face {
+    font-family: ballpark;
+    src: url(../polices/ballpark.woff);
+}
+
+@font-face {
+    font-family: dayrom;
+    src: url(../polices/dayrom.woff);
+}
+
+
+body{
+    font-family: Ballpark Weiner,sans-serif;
+    font-family: dayrom,serif;
+    background-color: #F7EBCC;
+}
+
+/* header */
+
+header{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 80px;
+    border-bottom: 1px solid #760001;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding-top: 70px;
+}
+
+nav ul li, a{ 
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+}
+
+.titre h1{
+    font-family: ballpark,serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.iconeepingle{
+    display: flex;
+    flex-direction: row;
+}
+.conteneur-articles p{
+    text-align: justify;
+}
+.conteneur-articles{
+display: flex;
+flex-direction: row;
+padding: 20px 80px;
+align-items: center;
+border-bottom: 1px solid #760001;
+}
+article{
+    width: 1300px;
+    margin-right: 20px;
+}
+aside{
+    width: 500px;
+    height: 350px;
+    background-color: rgb(54, 54, 52);
+    color: white;
+    padding: 10px;
+    gap: 20px;
+    border-radius: 12px;
+    align-items: center;
+    justify-content: center;
+}
+.banniere{
+    padding: 15px 80px;
+}
+.conteneur-banniere{
+    background-image: url(../ZoZor/images/sanfrancisco.jpg);
+    border-radius: 12px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.strip{
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: white;
+    border-radius: 0 0 12px 12px;
+    padding: 15px;
+}
+.bouton{
+    display: flex;
+    flex-direction: row;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    gap: 7px;
+    border-radius: 7px;
+}
+.ico_top{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+footer{
+    padding:20px 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
